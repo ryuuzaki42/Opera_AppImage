@@ -5,7 +5,7 @@ Web browser - https://www.opera.com/
 ## Repository: https://github.com/ryuuzaki42/Opera_AppImage
 
 ### Opera + nwjs-ffmpeg-prebuilt + WidevineCdm
-    Opera: 141.0.6089.33
+    Opera: 142.0.6098.32
     nwjs-ffmpeg-prebuilt: 0.121.0
 
 ## Options
